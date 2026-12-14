@@ -26,19 +26,19 @@
     "astro": "^7.4.13",
     "katex": "^0.19.1",
     "satteri": "^0.11.7",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "ultrahtml": "^1.7.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/compiler-rs": "^0.5.3",
     "budoux": "^0.10.4",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "playwright": "1.65.1",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1",
-    "wrangler": "^4.166.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.1"
   },
   "devEngines": {
     "packageManager": {
