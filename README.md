@@ -12,6 +12,15 @@ pnpm install
 pnpm dev
 ```
 
+## Type checking
+
+Run `pnpm typecheck` to check both the blog and the Open Graph cards. For each site,
+`astro sync` generates the collection types before `tsc` checks the TypeScript and
+`.astro` files. The `--runExternalCode` flag lets TypeScript run `@astrojs/ts-content-mapper`.
+
+If your editor reports missing collection types after a fresh install, run
+`pnpm typecheck` once to generate them for both sites.
+
 ## Open Graph images
 
 The Open Graph images are rendered ahead of time and committed under `public/og/`: one
