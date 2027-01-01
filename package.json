@@ -20,25 +20,25 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.10",
+    "@astrojs/markdown-satteri": "^0.5.0",
     "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.7",
-    "astro": "^7.4.14",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.2",
     "katex": "^0.19.1",
     "satteri": "^0.11.7",
     "sharp": "^0.35.6",
     "ultrahtml": "^1.7.0"
   },
   "devDependencies": {
-    "@astrojs/compiler-rs": "^0.5.3",
+    "@astrojs/compiler-rs": "^0.6.0",
     "@astrojs/ts-content-mapper": "^0.2.1",
-    "budoux": "^0.10.5",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "playwright": "1.65.2",
+    "budoux": "^0.11.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "playwright": "1.66.1",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.176.0"
   },
   "devEngines": {
     "packageManager": {
