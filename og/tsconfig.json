@@ -1,11 +1,13 @@
 {
   "extends": "astro/tsconfigs/strict",
+  "contentMappers": [{ "package": "@astrojs/ts-content-mapper", "extensions": [".astro"] }],
   "include": [".astro/types.d.ts", "**/*"],
   "exclude": ["dist"],
   "compilerOptions": {
     "paths": {
-      // The cards use the blog's own text and styles; nothing in the blog uses the cards.
-      "@blog/*": ["../src/*"]
+      // The cards import the blog via @blog/*, and those modules use @/* internally.
+      "@blog/*": ["../src/*"],
+      "@/*": ["../src/*"]
     }
   }
 }
